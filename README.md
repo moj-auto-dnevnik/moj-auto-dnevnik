@@ -108,23 +108,8 @@ grep -rl "moj-auto-dnevnik.github.io/moj-auto-dnevnik" . --include="*.html" --in
 Slika za deljenje linka: `assets/og-share.jpg` (1200×630).
 
 
-## Historical updates (superseded by the November 26 update below)
+## Website update — December 2, 2026 (v27)
 
-### Website update — November 22, 2026
+Based on the publisher-supplied v26 ZIP dated November 26, 2026. Google Play price is 1,99 €; App Store price is 2,39 €, as supplied by the publisher. All six store buttons show the correct store-specific price, localized in Serbian Latin, English and German. Removed one-time purchase/no subscription/no ads promotional claims, the shared price, and outdated release labels; Wi-Fi capabilities remain documented without an old version heading. The purchase FAQ uses the separate prices and notes that the store confirms country-specific pricing. Public release remains Android 1.4 and iOS 1.4. Existing legal dates, policies, media, scripts and styling are preserved. Only index.html and README.md changed. The supplied v26 ZIP is the rollback. No mobile app changes, store-price changes or publication were performed.
 
-Google Play and App Store labels: 1.3.1. Updated release news and Wi-Fi transfer information in Serbian Latin, English and German. App supports five languages, with Serbian in both scripts. Original screenshots, styles, scripts, pricing and store URLs are unchanged. Store approval and physical-device sync were not independently verified by this website update.
-
-
-### Privacy review — November 22, 2026
-
-Public release labels remain 1.3.1 and the requested policy date remains November 5, 2026. Privacy and Wi-Fi FAQ text now distinguishes automatic synchronization after user-approved pairing, unencrypted LAN content, password-encrypted backups, optional system speech processing and system-managed copies. Styles, scripts, media, homepage, support and terms are unchanged. No store compliance approval or physical-device test is implied.
-
-### Update — November 22, 2026
-
-Google Play label and footer: Android 1.4; App Store stays iOS 1.3.1. Added Version 1.4 news (Google Play), language-specific gallery (English and German store images; Serbian keeps the original screenshots), publisher details (Miladinka Kitić, trader – natural person, address, email, phone) on Contact, Privacy and Terms, and 1.4 data/permissions/exports wording in Privacy and Terms. Legal pages dated November 22, 2026. No physical-device or store-approval check is implied.
-Homepage hero and app-screen showcase switch to the English/German store images per language (Serbian unchanged).
-
-
-## Current website update — November 26, 2026 (v26)
-
-Version 1.4 is now listed for both Google Play/Android and App Store/iOS, as confirmed by the publisher. Store badges, release news, FAQ answers and every page footer are aligned in Serbian Latin, English and German. The homepage update date, Privacy Policy and Terms of Use dates are November 26, 2026; sitemap lastmod values are 2026-11-26. Historical 1.3.1 Wi-Fi release notes remain historical. Design, prices, scripts, media, store URLs and legal body text are unchanged. This is a static website source package, not a mobile application build or a store-compliance certification. The original v25 archive remains the rollback. No publication was performed.
+Verification: all seven HTML pages reviewed in SR/EN/DE on desktop and phone layouts; store prices and links checked, image loading and gallery reviewed. The website is static: no package install, mobile build or server service is required. Physical devices, actual store checkout and store compliance are not certified by this website update.
